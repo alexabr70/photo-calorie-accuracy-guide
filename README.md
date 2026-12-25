@@ -1,3 +1,5 @@
+🌐 **English** · [日本語](README.ja.md) · [한국어](README.ko.md) · [繁體中文](README.zh-TW.md) · [العربية](README.ar.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Nederlands](README.nl.md) · [Português (BR)](README.pt-BR.md)
+
 # Photo Calorie Accuracy Guide & Mifflin-St Jeor Reference (EN / RU)
 
 A transparent, practical breakdown of **how accurate AI photo calorie estimates really are**, why showing an honest calorie range beats fake single-number precision, and a CSV reference of hidden cooking calories.
@@ -6,7 +8,7 @@ A transparent, practical breakdown of **how accurate AI photo calorie estimates 
 > - **English:** [US Food & Drink Calorie Database (40 Meals)](https://porsi.okiapps.com/calories/) · [Photo Calorie Accuracy Guide](https://porsi.okiapps.com/guides/photo-calorie-accuracy/) · [Calorie & Macro Calculator](https://porsi.okiapps.com/calorie-calculator/) · [Daily Protein Calculator](https://porsi.okiapps.com/protein-calculator/) · [Calorie Deficit Calculator](https://porsi.okiapps.com/calorie-deficit-calculator/) · [Porsi vs MyFitnessPal vs Cal AI](https://porsi.okiapps.com/compare/)
 > - **Русский:** [Погрешность оценки калорий по фото](https://porsi.okiapps.com/ru/guides/photo-calorie-accuracy/) · [Калькулятор калорий и БЖУ](https://porsi.okiapps.com/ru/calorie-calculator/) · [Калькулятор белка](https://porsi.okiapps.com/ru/protein-calculator/) · [Калькулятор дефицита](https://porsi.okiapps.com/ru/calorie-deficit-calculator/)
 > - **More languages:** [日本語](https://porsi.okiapps.com/ja/) · [Español](https://porsi.okiapps.com/es-es/) · [Deutsch](https://porsi.okiapps.com/de-de/) · [Українська](https://porsi.okiapps.com/uk/) · [Português](https://porsi.okiapps.com/pt-br/) · [한국어](https://porsi.okiapps.com/ko/)
-> - **Private iPhone app (honest calorie ranges, 1 full free AI analysis/day, no account):** [Porsi on the App Store](https://apps.apple.com/app/id6792376563) · [porsi.okiapps.com](https://porsi.okiapps.com/)
+> - **Private iPhone app (honest calorie ranges, 3 free starter AI analyses, no account):** [Porsi on the App Store](https://apps.apple.com/app/id6792376563?pt=128875023&ct=github-porsi-en&mt=8) · [porsi.okiapps.com](https://porsi.okiapps.com/)
 
 ## Typical Error Range by Meal Type
 | Meal Type | Typical Error Range | Main Source of Error |
@@ -34,5 +36,5 @@ Informational reference only. Not medical or dietary advice.
 - Подробное руководство: [porsi.okiapps.com/ru/guides/photo-calorie-accuracy](https://porsi.okiapps.com/ru/guides/photo-calorie-accuracy/)
 - Бесплатные браузерные калькуляторы: [Калории и БЖУ](https://porsi.okiapps.com/ru/calorie-calculator/) · [Норма белка](https://porsi.okiapps.com/ru/protein-calculator/) · [Дефицит калорий](https://porsi.okiapps.com/ru/calorie-deficit-calculator/)
 - Сравнение: [Porsi против MyFitnessPal и Cal AI](https://porsi.okiapps.com/ru/compare/)
-- Приложение для iPhone без регистрации: [Porsi в App Store](https://apps.apple.com/app/id6792376563)
+- Приложение для iPhone без регистрации: [Porsi в App Store](https://apps.apple.com/app/id6792376563?pt=128875023&ct=github-porsi-ru&mt=8)
 - Все приложения студии: [OkiApps](https://okiapps.com/)
